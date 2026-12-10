@@ -1,0 +1,17 @@
+CAPTURAS DOS PLANOS - FINANCETEC RM 23211
+
+Guarde aqui os planos reais e capturas de tela recolhidos durante a execucao.
+Nao inclua planos simulados.
+
+Sugestao de nomes:
+  MySQL_pequena_sem_A1.txt
+  MySQL_pequena_com_B1.txt
+  MySQL_massiva_sem_C.txt
+  SQLServer_pequena_sem_A1.sqlplan
+  SQLServer_massiva_com_C.sqlplan
+
+Para o MySQL, salve/copie a saida de EXPLAIN ANALYZE.
+Para o SQL Server, no SSMS use Include Actual Execution Plan (Ctrl+M),
+clique no plano e salve em arquivo .sqlplan. Tambem capture STATISTICS TIME/IO.
+
+Repita para A1, A2, B1, B2 e C, antes e depois dos indices, nos dois tamanhos.
